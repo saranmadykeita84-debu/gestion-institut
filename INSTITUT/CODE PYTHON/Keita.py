@@ -9,7 +9,7 @@ def connecter():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="Keita224",  # Remplace par ton mot de passe MySQL
+        password="",  # Remplace par ton mot de passe MySQL
         database="institut",
         auth_plugin="mysql_native_password"
     )
