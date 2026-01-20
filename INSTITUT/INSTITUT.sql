@@ -108,7 +108,7 @@ CREATE INDEX idx_eval_matiere_etudiant ON EVALUATION(ID_MATIERE, ID_ETUDIANT);
 
 -- Mise à jour du mot de passe root (si nécessaire uniquement)
 -- ATTENTION : n'exécute ça que si tu veux changer le mot de passe MySQL de root
-ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'Keita224';
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '';
 FLUSH PRIVILEGES;
 
 
